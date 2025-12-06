@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uncle's Hardware Store</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f7f7f7; }
+    header { background: #1e3a8a; color: white; padding: 20px; text-align: center; }
+    nav { background: #1e40af; padding: 10px; display: flex; justify-content: center; gap: 20px; }
+    nav a { color: white; text-decoration: none; font-weight: bold; }
+    .section { padding: 40px; max-width: 1000px; margin: auto; }
+    .services, .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    footer { background: #1e3a8a; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+    button { padding: 10px 20px; background: #1e3a8a; color: white; border: none; border-radius: 5px; cursor: pointer; }
+      footer { background: #1e3a8a; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+    button { padding: 10px 20px; background: #1e3a8a; color: white; border: none; border-radius: 5px; cursor: pointer; transition: 0.3s; }
+    button:hover { background: #16377c; }
+    img { box-shadow: 0 0 10px rgba(0,0,0,0.15); }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="KISUKUTI Hardware Logo" style="width:120px; margin-bottom:10px;">
+    <h1>KISUKUTI HARDWARE</h1>
+    <p>Quality building & construction materials proudly serving Kisasi.</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#products">Products</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>We are a reliable hardware store offering high‑quality construction tools, materials, and expert advice for builders, homeowners, and contractors. Our goal is to provide durable products at affordable prices with excellent customer service.</p>
+  </section>
+
+  <section id="services" class="section">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card"><h3>Building Materials Supply</h3><p>Cement, sand, ballast, steel bars, roofing sheets, and more.</p></div>
+      <div class="card"><h3>Tools & Equipment</h3><p>Hammers, drills, spades, saws, and electrical tools.</p></div>
+      <div class="card"><h3>Expert Guidance</h3><p>We help customers choose the right tools and materials for their projects.</p></div>
+      <div class="card"><h3>Delivery Services</h3><p>Fast and reliable delivery for bulk orders within the area.</p></div>
+    </div>
+  </section>
+
+  <section id="products" class="section">
+    <h2>Popular Products</h2>
+    <div class="products">
+      <div class="card"><h3>Cement</h3><p>Bamburi • Savannah • Rhino.</p></div>
+      <div class="card"><h3>Steel Bars</h3><p>R6, R8, R10, R12, R16, R20, R25.</p></div>
+      <div class="card"><h3>Ballast & Sand</h3><p>Machine‑cut ballast • River sand • Quarry dust.</p></div>
+      <div class="card"><h3>Roofing Materials</h3><p>Mabati sheets • Ridge caps • Nails.</p></div>
+      <div class="card"><h3>Timber</h3><p>2×2 • 2×4 • 4×2 • 6×2 • 1×12.</p></div>
+      <div class="card"><h3>Plumbing</h3><p>Pipes • Fittings • Taps • Water tanks.</p></div>
+      <div class="card"><h3>Paints</h3><p>Duracoat • Crown • Plascon • Brushes & rollers.</p></div>
+      <div class="card"><h3>Tools</h3><p>Hammers • Spades • Drills • Saws • Wheelbarrows.</p></div>
+    </div>
+  </section>
+
+  <section id="gallery" class="section">
+    <h2>Gallery</h2>
+    <div class="products">
+      <div class="card"><img src="kisikuti_outside.jpg" alt="KISUKUTI Hardware Exterior" style="width:100%; border-radius:10px;"><p>Shop exterior – KISUKUTI HARDWARE, Kisasi</p></div>
+      <div class="card"><img src="kisikuti_inside.jpg" alt="KISUKUTI Hardware Counter" style="width:100%; border-radius:10px;"><p>Inside counter & stocked shelves</p></div>
+    </div>
+
+    <h3>Find Us on Google Maps</h3>
+    <iframe src="https://www.google.com/maps?q=-1.5273435108265558,38.023467410376036&z=16&output=embed" width="100%" height="350" style="border:0; border-radius:10px;"></iframe>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p><strong>Location:</strong> Kisasi, Kenya</p>
+    <p><strong>Coordinates:</strong> -1.5273435108265558, 38.023467410376036</p>
+    <p><strong>Owner Phone:</strong> 0728864607</p>
+    <p><strong>Email:</strong> kisukutihardware@gmail.com</p>
+    <h3>Store Hours</h3>
+    <p>Monday – Friday: 7:30 AM – 6:00 PM</p>
+    <p>Saturday: 8:00 AM – 5:00 PM</p>
+    <p>Sunday & Holidays: Closed</p>
+    <p><strong>WhatsApp:</strong></p>
+    <a href="https://wa.me/254728864607"><button>Chat on WhatsApp</button></a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Uncle's Hardware Store | All Rights Reserved</p>
+  </footer>
+  <footer>
+    <p>&copy; 2025 KISUKUTI HARDWARE | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
